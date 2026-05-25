@@ -1,0 +1,43 @@
+/* Page background and font */
+body {
+    background-color: #f9f9f9;
+    font-family: Verdana, sans-serif;
+    margin: 20px;
+}
+
+/* Heading style */
+h1 {
+    color: darkblue;
+    text-align: center;
+    border-bottom: 2px solid #333;
+    padding-bottom: 10px;
+}
+
+/* Paragraph style */
+p {
+    color: #444;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+/* Special highlighted text */
+.highlight {
+    background-color: #ffffcc;
+    border-left: 4px solid orange;
+    padding: 5px;
+}
+
+/* Link style */
+a {
+    display: inline-block;
+    margin-top: 15px;
+    text-decoration: none;
+    color: white;
+    background-color: darkgreen;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+a:hover {
+    background-color: limegreen;
+}
